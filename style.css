@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.header{
+    width: 1440px;
+    height: 800px;
+    background-color: #F3D7B7;
+    margin: 0 auto;
+}
+.nav{
+    width: 1340px;
+    height: 24px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+}
+
+.nav ul li{
+    color: #333333;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.header-content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-content-text{
+    width: 464px;
+    height: 367px;
+    margin-top: 130px;
+    margin-left: 50px;
+}
+.header-content-text h1{
+    font-weight: 700;
+    font-size: 64px;
+    color: #000000;
+}
+
+.header-content-text p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    padding-top: 47px;
+}
+.header-content-text button{
+    width: 193px;
+    height: 51px;
+    background-color: #0A775F;
+    color: #FFFFFF;
+    border-radius: 100px;
+    margin-top: 47px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+}
+.header-content-text button:hover{
+    
+}
+.header-content-img{
+    margin-left: auto;
+
+}
+.header-content-img img{
+    margin-top: 130px;
+}
+.section{
+    width: 1440px;
+    margin: 0 auto;
+}
+.section h1{
+    text-align: center;
+    padding: 82px;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+
+}
+.sectiondiv1{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.sectionimg{
+    margin-top: 42px;
+    margin-left: 158px;
+}
+.sectiondiv2{
+    height: 130px;
+    width: 455px;
+    margin-top: 163px;
+    margin-left: 117px;
+    margin-right: 250px;
+}
+.sectiondiv2 h2{
+    font-weight: 500;
+    font-size: 48px;
+}
+.sectiondiv2 p{
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 34px;
+    color: #333333;
+}
